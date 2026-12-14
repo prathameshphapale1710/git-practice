@@ -2,4 +2,6 @@ def add(a,b):
     x = a+b
     return x
 
-print(add(5,10))
+
+r = add(10,20)
+print(r)
